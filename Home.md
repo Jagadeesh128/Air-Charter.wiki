@@ -179,9 +179,3 @@ A: Yes, just configure Apache/PHP/MySQL as above.
 - Contributions welcome via Pull Requests or Issues on GitHub
 
 ---
-
-## References
-
-- [Air-Charter GitHub Repository](https://github.com/Jagadeesh128/Air-Charter)
-- [Symfony Docs: Deploying & Configuring Apache](https://symfony.com/doc/current/setup/web_server_configuration.html)
-- [Running Symfony with Docker](https://symfony.com/doc/current/docker.html)
