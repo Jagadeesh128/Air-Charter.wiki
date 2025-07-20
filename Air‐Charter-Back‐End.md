@@ -1,5 +1,3 @@
-# Air-Charter Project Wiki
-
 ## Project Overview
 
 **Air-Charter** is a comprehensive Symfony web application for managing air charter bookings, tailored for administrative and end-user workflows. It combines PHP (Symfony), MySQL, Apache (or PHP built-in server), and integrates best practices for modular web application development and Dockerized deployment.
